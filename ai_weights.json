@@ -1,0 +1,8 @@
+{
+  "opens_hidden_card": 2.0,
+  "to_foundation": 1.5,
+  "frees_column": 1.0,
+  "moves_king_to_empty": 0.8,
+  "sequence_length": 0.3,
+  "depth_from_top": -0.1
+}
